@@ -7,6 +7,34 @@ This assignment evaluates your ability to:
 - write focused tests to reproduce a bug,
 - implement a minimal, reviewable fix.
 
+## Running Tests
+
+### Running Tests Locally
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Run the test suite:
+   ```bash
+   npm test
+   ```
+
+### Running Tests with Docker
+
+1. Build the Docker image:
+   ```bash
+   docker build -t ai-assignment .
+   ```
+
+2. Run the tests in Docker:
+   ```bash
+   docker run ai-assignment
+   ```
+
+The Docker container will automatically install dependencies and run the test suite.
+
 ## What you will do
 
 ### 1) Dockerfile (required)

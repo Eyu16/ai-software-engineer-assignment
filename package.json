@@ -1,0 +1,16 @@
+{
+  "name": "ai-software-engineer-assignment-ts",
+  "version": "1.0.0",
+  "description": "AI Software Engineer Assignment",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "5.3.3",
+    "vitest": "1.2.2",
+    "@vitest/ui": "1.2.2"
+  },
+  "dependencies": {}
+}
+
